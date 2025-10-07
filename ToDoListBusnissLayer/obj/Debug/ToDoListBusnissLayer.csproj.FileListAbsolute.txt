@@ -1,0 +1,18 @@
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\bin\Debug\ToDoListBusnissLayer.dll
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\bin\Debug\ToDoListBusnissLayer.pdb
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\bin\Debug\ToDoListDataAccessLayer.dll
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\bin\Debug\ToDoListDataAccessLayer.pdb
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.csproj.AssemblyReference.cache
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.csproj.CoreCompileInputs.cache
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\obj\Debug\ToDoList.F9058412.Up2Date
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.dll
+C:\Users\TOPTECH\source\C#\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.pdb
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\bin\Debug\ToDoListBusnissLayer.dll
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\bin\Debug\ToDoListBusnissLayer.pdb
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\bin\Debug\ToDoListDataAccessLayer.dll
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\bin\Debug\ToDoListDataAccessLayer.pdb
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.csproj.AssemblyReference.cache
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.csproj.CoreCompileInputs.cache
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\obj\Debug\ToDoList.F9058412.Up2Date
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.dll
+C:\Users\TOPTECH\source\C#\To Do List\ToDoListBusnissLayer\obj\Debug\ToDoListBusnissLayer.pdb
